@@ -1,0 +1,54 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="ua.wishlist.music"
+4    android:versionCode="6"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:2:5-67
+11-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:2:22-64
+12
+13    <application
+13-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:3:5-11:19
+14        android:debuggable="true"
+15        android:extractNativeLibs="false"
+16        android:label="Фонотека планів"
+16-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:3:18-49
+17        android:testOnly="true"
+18        android:theme="@android:style/Theme.Material.NoActionBar" >
+18-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:3:50-107
+19        <activity
+19-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:9-10:20
+20            android:name="ua.wishlist.music.MainActivity"
+20-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:19-47
+21            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
+21-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:5:13-87
+22            android:exported="true" >
+22-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:48-71
+23            <intent-filter>
+23-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:6:13-9:29
+24                <action android:name="android.intent.action.MAIN" />
+24-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:7:17-69
+24-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:7:25-66
+25
+26                <category android:name="android.intent.category.LAUNCHER" />
+26-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:8:17-77
+26-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:8:27-74
+27            </intent-filter>
+28        </activity>
+29
+30        <service
+30-->[androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+31            android:name="androidx.room.MultiInstanceInvalidationService"
+31-->[androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+32            android:directBootAware="true"
+32-->[androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+33            android:exported="false" />
+33-->[androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+34    </application>
+35
+36</manifest>

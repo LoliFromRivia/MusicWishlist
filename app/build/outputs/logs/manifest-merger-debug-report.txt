@@ -1,0 +1,80 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:1:1-12:12
+INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:1:1-12:12
+INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:1:1-12:12
+INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:1:1-12:12
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:17:1-31:12
+MERGED from [androidx.annotation:annotation-experimental:1.1.0-rc01] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\2e3dc5ab22888843e5400759e8072aec\transformed\annotation-experimental-1.1.0-rc01\AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\61802c1ec3360e1809604cc448d88f22\transformed\core-runtime-2.2.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\9015f51b094ceb06fa9bcd6534a30fb8\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\20f276da98034813e510d22bbea51f19\transformed\sqlite-2.4.0\AndroidManifest.xml:17:1-22:12
+	package
+		INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:1:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:2:5-67
+	android:name
+		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:2:22-64
+application
+ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:3:5-11:19
+INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:3:5-11:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:23:5-29:19
+	android:extractNativeLibs
+		INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml
+	android:label
+		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:3:18-49
+	android:theme
+		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:3:50-107
+activity#ua.wishlist.music.MainActivity
+ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:9-10:20
+	android:exported
+		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:48-71
+	android:configChanges
+		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:5:13-87
+	android:name
+		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:19-47
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:6:13-9:29
+action#android.intent.action.MAIN
+ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:7:17-69
+	android:name
+		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:7:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:8:17-77
+	android:name
+		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:8:27-74
+uses-sdk
+INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml
+INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:21:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.1.0-rc01] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\2e3dc5ab22888843e5400759e8072aec\transformed\annotation-experimental-1.1.0-rc01\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.annotation:annotation-experimental:1.1.0-rc01] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\2e3dc5ab22888843e5400759e8072aec\transformed\annotation-experimental-1.1.0-rc01\AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\61802c1ec3360e1809604cc448d88f22\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\61802c1ec3360e1809604cc448d88f22\transformed\core-runtime-2.2.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\9015f51b094ceb06fa9bcd6534a30fb8\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite-framework:2.4.0] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\9015f51b094ceb06fa9bcd6534a30fb8\transformed\sqlite-framework-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\20f276da98034813e510d22bbea51f19\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+MERGED from [androidx.sqlite:sqlite:2.4.0] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\20f276da98034813e510d22bbea51f19\transformed\sqlite-2.4.0\AndroidManifest.xml:20:5-44
+	android:targetSdkVersion
+		INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml
+service#androidx.room.MultiInstanceInvalidationService
+ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+	android:exported
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:28:13-60
+	android:directBootAware
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+	android:name
+		ADDED from [androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\8.11.1\transforms\6d9adaf4b4db977da4203cf0af7debc2\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
