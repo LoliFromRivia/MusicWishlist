@@ -23,12 +23,12 @@
 18-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:3:50-107
 19        <activity
 19-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:9-10:20
-20            android:name="ua.wishlist.music.MainActivity"
-20-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:19-47
+20            android:name="ua.wishlist.music.ui.MainActivity"
+20-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:19-50
 21            android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
 21-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:5:13-87
 22            android:exported="true" >
-22-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:48-71
+22-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:51-74
 23            <intent-filter>
 23-->C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:6:13-9:29
 24                <action android:name="android.intent.action.MAIN" />

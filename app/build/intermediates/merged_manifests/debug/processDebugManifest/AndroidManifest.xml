@@ -17,7 +17,7 @@
         android:testOnly="true"
         android:theme="@android:style/Theme.Material.NoActionBar" >
         <activity
-            android:name="ua.wishlist.music.MainActivity"
+            android:name="ua.wishlist.music.ui.MainActivity"
             android:configChanges="orientation|screenSize|screenLayout|keyboardHidden"
             android:exported="true" >
             <intent-filter>

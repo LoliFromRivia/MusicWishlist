@@ -10,5 +10,5 @@ public final class BuildConfig {
   public static final int VERSION_CODE = 6;
   public static final String VERSION_NAME = "1.0";
   // Field from default config.
-  public static final String CONTACT_EMAIL = "hlolitsundere@gmail.com";
+  public static final String CONTACT_EMAIL = "example@gmail.com";
 }

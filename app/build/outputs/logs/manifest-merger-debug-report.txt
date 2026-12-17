@@ -32,14 +32,14 @@ MERGED from [androidx.room:room-runtime:2.6.1] C:\Users\Mykhailo\.gradle\caches\
 		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:3:18-49
 	android:theme
 		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:3:50-107
-activity#ua.wishlist.music.MainActivity
+activity#ua.wishlist.music.ui.MainActivity
 ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:9-10:20
 	android:exported
-		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:48-71
+		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:51-74
 	android:configChanges
 		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:5:13-87
 	android:name
-		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:19-47
+		ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:4:19-50
 intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
 ADDED from C:\Hlam\MusicApp\MusicWishlist\MusicWishlist\app\src\main\AndroidManifest.xml:6:13-9:29
 action#android.intent.action.MAIN
